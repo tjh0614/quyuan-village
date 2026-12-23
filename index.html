@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f5eb">
+  <title>屈原村 · 诗意乐平里，屈原诞生地</title>
+  <meta name="description" content="湖北省宜昌市秭归县屈原镇屈原村乡土志。走进香溪河畔的乐平里，读三闾骚坛的故事，了解乡土人情、村务公开和村中大事。">
+  <link rel="preload" as="image" href="assets/river.webp">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="assets/lucide.min.js"></script>
+  <script defer src="content.js"></script>
+  <script defer src="site.js"></script>
+  <script defer src="weather.js"></script>
+</head>
+<body>
+  <header id="header">
+    <div class="head-inner">
+      <a class="brand" href="#home" aria-label="屈原村首页"><span class="brand-seal" aria-hidden="true">屈</span>屈原村</a>
+      <nav id="navigation" aria-label="主导航">
+        <a href="#home" aria-current="location">首页</a>
+        <a href="#village">村情概览</a>
+        <a href="#stories">乡土人情</a>
+        <a href="#affairs">村务公开</a>
+        <a href="#events">大事记</a>
+      </nav>
+      <div class="tools">
+        <button id="weatherButton" class="weather-button" aria-expanded="false" aria-controls="weatherPanel" aria-label="屈原村周边天气">
+          <span id="weatherNow"><i data-lucide="cloud-sun"></i>今日天气</span><i data-lucide="chevron-down"></i>
+        </button>
+        <span class="divider"></span>
+        <button id="sound" class="icon sound" aria-label="播放山水琴音" aria-pressed="false" title="播放山水琴音"><i data-lucide="music-2"></i></button>
+        <button id="menu" class="icon" aria-label="展开导航" aria-controls="navigation" aria-expanded="false"><i data-lucide="menu"></i></button>
+      </div>
+      <aside class="popover" id="weatherPanel" aria-label="屈原村周边预报" hidden>
+        <div class="row"><b>屈原村周边预报</b><button class="icon" id="refresh" title="更新天气" aria-label="更新天气"><i data-lucide="refresh-cw"></i></button></div>
+        <div id="forecast" aria-live="polite">正在获取天气…</div>
+        <div class="row credit"><a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo ↗</a><span>山区格点预报，仅供参考</span></div>
+      </aside>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="home" aria-labelledby="place">
+      <div class="scenery" aria-hidden="true">
+        <div class="painting">
+          <div class="landscape"><img src="assets/river.webp" alt="" fetchpriority="high"></div>
+          <img class="mist mist-a" src="assets/mist.webp" alt="">
+          <img class="mist mist-b" src="assets/mist.webp" alt="">
+          <img class="boat" src="assets/boat.webp" alt="">
+          <div class="poet"><img src="assets/poet.webp" alt=""><img class="sash" src="assets/sash.webp" alt=""></div>
+        </div>
+        <canvas id="air"></canvas>
+      </div>
+      <div class="hero-copy">
+        <p class="locator"><span></span>湖北&ensp;·&ensp;宜昌&ensp;·&ensp;秭归<span></span></p>
+        <h1 id="place"><img src="assets/name.webp" alt="屈原村"><span class="stamp" aria-hidden="true">故里</span></h1>
+        <p class="motto">诗意乐平里<em>·</em>屈原诞生地</p>
+        <a class="primary" href="#village">走进屈原村<i data-lucide="arrow-right"></i></a>
+      </div>
+      <div class="hero-controls">
+        <button class="scene-button" id="sceneButton" aria-controls="scenePanel" aria-expanded="false" title="切换山水景色"><i data-lucide="mountain-snow"></i><span id="sceneName">香溪晴岚</span><i data-lucide="chevrons-up-down"></i></button>
+        <div class="popover scene-panel" id="scenePanel" aria-label="山水景色" hidden></div>
+        <a href="#news" class="scroll-link" title="往下浏览" aria-label="往下浏览"><i data-lucide="chevrons-down"></i></a>
+        <button id="motion" class="icon" title="暂停动画" aria-label="暂停动画" aria-pressed="false"><i data-lucide="pause"></i></button>
+      </div>
+    </section>
+    <section id="news" class="news" aria-labelledby="newsTitle">
+      <div class="wrap news-inner">
+        <h2 id="newsTitle"><i data-lucide="megaphone"></i>村讯速递</h2>
+        <button id="headline" aria-live="polite"></button>
+        <div class="news-controls">
+          <button class="icon" id="prevNews" aria-label="上一条村讯" title="上一条村讯"><i data-lucide="chevron-left"></i></button>
+          <button class="icon" id="nextNews" aria-label="下一条村讯" title="下一条村讯"><i data-lucide="chevron-right"></i></button>
+        </div>
+      </div>
+    </section>
+    <section class="wrap chapter village" id="village">
+      <div class="overview">
+        <div class="kicker">村情概览</div>
+        <h2>香溪河畔的乐平里</h2>
+        <p>从秭归县屈原镇向北，沿着香溪河走，便到了屈原村。这里又叫乐平里，是战国诗人屈原的诞生地。山坡上是层层橘园，村中有一群放下锄头就能提笔作诗的乡亲。</p>
+        <dl><div><dt>村域面积</dt><dd>11<small> 平方公里</small></dd></div><div><dt>村民小组</dt><dd>5<small> 个</small></dd></div><div><dt>全村户数</dt><dd>727<small> 户</small></dd></div></dl>
+        <p class="note">据屈原村村委会《屈原村2025年党建工作总结》</p>
+        <button class="text-link" data-read="intro">详阅村情 <i data-lucide="arrow-up-right"></i></button>
+      </div>
+      <div class="village-art" role="img" aria-label="香溪两岸村舍山水意境画"><img src="assets/village.webp" alt="" loading="lazy"></div>
+    </section>
+    <section id="stories" class="story-band">
+      <div class="wrap chapter">
+        <div class="kicker">乡土人情</div><h2>屈乡的诗与日常</h2>
+        <div class="story-grid" id="storiesList"></div>
+      </div>
+    </section>
+    <section id="affairs" class="wrap chapter">
+      <div class="kicker">村务公开</div>
+      <div class="row"><h2>村务信息</h2><a class="text-link" href="https://www.hbzg.gov.cn/zfxxgk/cjgk_index.html?depid=1492" target="_blank" rel="noopener">村委会公开专栏 <i data-lucide="external-link"></i></a></div>
+      <div class="filters" id="filters" role="group" aria-label="村务分类"></div>
+      <div id="docsList" aria-live="polite"></div>
+      <p class="note">往年文件仅供查阅。现行政策及办事安排以发布机关最新公告为准。</p>
+    </section>
+    <section id="events" class="wrap chapter">
+      <div class="kicker">大事记</div><h2>乐平里记事</h2>
+      <ol class="timeline" id="timeline"></ol>
+    </section>
+  </main>
+  <footer><div class="wrap">
+    <div class="row"><a href="#home" class="brand"><span class="brand-seal" aria-hidden="true">屈</span>屈原村</a><a href="#home" class="icon" title="返回首页" aria-label="返回首页"><i data-lucide="arrow-up"></i></a></div>
+    <p>湖北省宜昌市秭归县屈原镇屈原村</p>
+    <div class="row footnote"><span>乡土文化展示页 · 非政府官方网站</span><span>资料来源：<a href="https://www.hbzg.gov.cn/" target="_blank" rel="noopener">秭归县人民政府</a>　天气：<a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a></span></div>
+  </div></footer>
+  <dialog id="reader" aria-labelledby="articleTitle">
+    <button class="icon close" aria-label="关闭文章" title="关闭文章" autofocus><i data-lucide="x"></i></button>
+    <article id="article"></article>
+  </dialog>
+</body>
+</html>
